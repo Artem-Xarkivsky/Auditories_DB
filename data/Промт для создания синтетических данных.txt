@@ -1,0 +1,15 @@
+Сгенерируй синтетические CSV-файлы (кодировка UTF-8, разделитель `,`, с заголовками) для 14 таблиц проекта «Система управления аудиториями в университете» в СУБД "PostgreSQL". В каждой таблице должно быть не менее 50 строк. Строго соблюдай все внешние ключи (FK), ограничения UNIQUE и CHECK:
+- `buildings`: building_id, name, address, floors_count (>0), code
+- `classroom_types`: classroom_type_id, name, description, is_active
+- `equipment_types`: equipment_type_id, name, category, is_portable
+- `institutes_faculties`: institute_id, name, short_name, dean_email
+- `departments`: department_id, institute_id (FK), name (UNIQUE вместе с institute_id)
+- `courses`: course_id, department_id (FK), code (UNIQUE), title
+- `user_roles`: role_id, code (UNIQUE), name (первые строки — `teacher`, `student`, `admin`, `maintenance`, остальные — специализированные роли)
+- `users`: user_id, role_id (FK), department_id (FK, NULL допустим), full_name, email (UNIQUE), is_active
+- `classrooms`: classroom_id, building_id (FK), classroom_type_id (FK), room_number (формат `9-602`), floor (>=-2), capacity (>0), status (`active`/`maintenance`), UNIQUE(building_id, room_number)
+- `classroom_equipment`: classroom_id (FK), equipment_type_id (FK), quantity (>0), condition (`ok`/`faulty`), updated_at; PK(classroom_id, equipment_type_id)
+- `classroom_capacity_history`: history_id, classroom_id (FK), capacity (>0), valid_from, valid_to (>= valid_from или пусто), version_num (>0)
+- `time_slots`: time_slot_id, slot_number (UNIQUE >0), start_time, end_time (> start_time)
+- `bookings`: booking_id, classroom_id (FK), time_slot_id (FK), user_id (FK), course_id (FK, NULL допустим), booking_date, attendees_count (>0 и <= capacity аудитории), status (`requested`/`confirmed`/`cancelled`), без дублей активных броней на одну пару (classroom_id, booking_date, time_slot_id)
+- `maintenance_requests`: request_id, classroom_id (FK), equipment_type_id (FK, NULL допустим), reported_by_user_id (FK), severity (`low`/`medium`/`critical`), status (`open`/`in_progress`/`done`), created_at

@@ -1,0 +1,88 @@
+<mxfile host="Electron">
+  <diagram name="Схема" id="ryp2E_L0hkMJM47CMIhR">
+    <mxGraphModel dx="622" dy="463" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="00bdDPTKpyLBTbm1Mkmv-15" edge="1" parent="1" source="00bdDPTKpyLBTbm1Mkmv-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=1;libavoidLanes=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=ERzeroToMany;endFill=0;endSize=7;startArrow=ERmandOne;startFill=0;" target="00bdDPTKpyLBTbm1Mkmv-5">
+          <mxGeometry relative="1" x="0.1205" as="geometry">
+            <Array as="points">
+              <mxPoint x="565" y="240" />
+              <mxPoint x="806.5" y="240" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="00bdDPTKpyLBTbm1Mkmv-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=19;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="&lt;font&gt;Корпус&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="190" x="470" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="00bdDPTKpyLBTbm1Mkmv-12" edge="1" parent="1" source="00bdDPTKpyLBTbm1Mkmv-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=1;libavoidLanes=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=ERzeroToMany;endFill=0;endSize=7;startArrow=ERmandOne;startFill=0;" target="00bdDPTKpyLBTbm1Mkmv-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="00bdDPTKpyLBTbm1Mkmv-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=19;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="Тип аудитории" vertex="1">
+          <mxGeometry height="80" width="190" x="759" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="00bdDPTKpyLBTbm1Mkmv-14" edge="1" parent="1" source="00bdDPTKpyLBTbm1Mkmv-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=1;libavoidLanes=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=ERzeroToMany;endFill=0;endSize=7;startArrow=ERzeroToMany;startFill=0;" target="00bdDPTKpyLBTbm1Mkmv-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="00bdDPTKpyLBTbm1Mkmv-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=19;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="Оборудование" vertex="1">
+          <mxGeometry height="80" width="190" x="470" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="00bdDPTKpyLBTbm1Mkmv-16" edge="1" parent="1" source="00bdDPTKpyLBTbm1Mkmv-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=1;libavoidLanes=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=ERzeroToMany;endFill=0;endSize=7;startArrow=ERmandOne;startFill=0;" target="00bdDPTKpyLBTbm1Mkmv-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="00bdDPTKpyLBTbm1Mkmv-17" edge="1" parent="1" source="00bdDPTKpyLBTbm1Mkmv-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=1;libavoidLanes=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=ERzeroToMany;endFill=0;endSize=7;startArrow=ERmandOne;startFill=0;" target="00bdDPTKpyLBTbm1Mkmv-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="00bdDPTKpyLBTbm1Mkmv-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=19;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="Аудитория" vertex="1">
+          <mxGeometry height="80" width="190" x="759" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="00bdDPTKpyLBTbm1Mkmv-21" edge="1" parent="1" source="00bdDPTKpyLBTbm1Mkmv-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=1;libavoidLanes=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=ERzeroToMany;endFill=0;endSize=7;startArrow=ERzeroToOne;startFill=0;" target="00bdDPTKpyLBTbm1Mkmv-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="00bdDPTKpyLBTbm1Mkmv-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=19;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="Кафедра" vertex="1">
+          <mxGeometry height="80" width="190" x="470" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="00bdDPTKpyLBTbm1Mkmv-25" edge="1" parent="1" source="00bdDPTKpyLBTbm1Mkmv-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=1;libavoidLanes=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=ERzeroToMany;endFill=0;endSize=7;startArrow=ERmandOne;startFill=0;" target="00bdDPTKpyLBTbm1Mkmv-8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1225" y="740" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="00bdDPTKpyLBTbm1Mkmv-28" edge="1" parent="1" source="00bdDPTKpyLBTbm1Mkmv-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=1;libavoidLanes=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=ERzeroToMany;endFill=0;endSize=7;startArrow=ERmandOne;startFill=0;" target="00bdDPTKpyLBTbm1Mkmv-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="00bdDPTKpyLBTbm1Mkmv-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=19;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="Пользователь" vertex="1">
+          <mxGeometry height="80" width="190" x="759" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="00bdDPTKpyLBTbm1Mkmv-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=19;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="Заявка на обслуживание" vertex="1">
+          <mxGeometry height="80" width="190" x="1130" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="00bdDPTKpyLBTbm1Mkmv-19" edge="1" parent="1" source="00bdDPTKpyLBTbm1Mkmv-9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=1;libavoidLanes=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=ERzeroToMany;endFill=0;endSize=7;startArrow=ERzeroToOne;startFill=0;" target="00bdDPTKpyLBTbm1Mkmv-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="00bdDPTKpyLBTbm1Mkmv-20" edge="1" parent="1" source="00bdDPTKpyLBTbm1Mkmv-9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=1;libavoidLanes=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=ERmandOne;endFill=0;endSize=7;startArrow=ERzeroToMany;startFill=0;" target="00bdDPTKpyLBTbm1Mkmv-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="00bdDPTKpyLBTbm1Mkmv-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=19;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="Дисциплина" vertex="1">
+          <mxGeometry height="80" width="190" x="470" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="00bdDPTKpyLBTbm1Mkmv-18" edge="1" parent="1" source="00bdDPTKpyLBTbm1Mkmv-10" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=1;libavoidLanes=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=ERmandOne;endFill=0;endSize=7;startArrow=ERzeroToMany;startFill=0;" target="00bdDPTKpyLBTbm1Mkmv-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="00bdDPTKpyLBTbm1Mkmv-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=19;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="Бронирование" vertex="1">
+          <mxGeometry height="80" width="190" x="759" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="00bdDPTKpyLBTbm1Mkmv-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=19;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="Время брони" vertex="1">
+          <mxGeometry height="80" width="190" x="1000" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="00bdDPTKpyLBTbm1Mkmv-27" edge="1" parent="1" source="00bdDPTKpyLBTbm1Mkmv-26" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=1;libavoidLanes=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=ERzeroToMany;endFill=0;endSize=7;startArrow=ERmandOne;startFill=0;" target="00bdDPTKpyLBTbm1Mkmv-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="00bdDPTKpyLBTbm1Mkmv-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=19;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="Институт/Факультет" vertex="1">
+          <mxGeometry height="80" width="190" x="210" y="700" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
